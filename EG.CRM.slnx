@@ -1,4 +1,4 @@
 <Solution>
-  <Project Path="../EG.CRM.Tests/EG.CRM.Tests.csproj" Id="93bbabc2-2cb0-44a9-b2cf-bdccb6f49ef0" />
   <Project Path="EG.CRM.csproj" Id="0cf8c924-faa5-47dc-ba91-6e7daefbc8e0" />
+  <Project Path="EG.CRM.Tests/EG.CRM.Tests.csproj" Id="93bbabc2-2cb0-44a9-b2cf-bdccb6f49ef0" />
 </Solution>
